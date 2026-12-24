@@ -1,0 +1,13 @@
+p=3 Jordan (half-size, eigenvalue)=((1, 0),) Kronecker degrees=(): dim V=2 corank=0 points=4 expected=4 ok
+p=3 Jordan (half-size, eigenvalue)=((1, 0), (1, 0)) Kronecker degrees=(): dim V=4 corank=0 points=40 expected=40 ok
+p=3 Jordan (half-size, eigenvalue)=((1, 0), (1, 1)) Kronecker degrees=(): dim V=4 corank=0 points=16 expected=16 ok
+p=3 Jordan (half-size, eigenvalue)=((1, None),) Kronecker degrees=(): dim V=2 corank=0 points=4 expected=4 ok
+p=3 Jordan (half-size, eigenvalue)=((2, 0),) Kronecker degrees=(): dim V=4 corank=0 points=13 expected=13 ok
+p=3 Jordan (half-size, eigenvalue)=((2, None),) Kronecker degrees=(): dim V=4 corank=0 points=13 expected=13 ok
+p=3 Jordan (half-size, eigenvalue)=((2, 1),) Kronecker degrees=(1,): dim V=7 corank=1 points=13 expected=13 ok
+p=3 Jordan (half-size, eigenvalue)=() Kronecker degrees=(0,): dim V=1 corank=1 points=1 expected=1 ok
+p=3 Jordan (half-size, eigenvalue)=() Kronecker degrees=(1, 2): dim V=8 corank=2 points=1 expected=1 ok
+p=3 Jordan (half-size, eigenvalue)=((1, 0),) Kronecker degrees=(0, 1): dim V=6 corank=2 points=4 expected=4 ok
+p=3 Jordan (half-size, eigenvalue)=((1, 0), (1, None)) Kronecker degrees=(1,): dim V=7 corank=1 points=16 expected=16 ok
+p=3 Jordan (half-size, eigenvalue)=((2, 1), (1, 0)) Kronecker degrees=(): dim V=6 corank=0 points=52 expected=52 ok
+ALL OK

@@ -24,7 +24,7 @@ Checked 24 Dec 2026. "Read theorem" = the statement was read in the paper; no pu
 
 ### 5.3 — Smoothness and orbits of the bi-Lagrangian Grassmannian LG(V,J)
 - **Status:** `PARTIAL`
-- **Confidence:** medium-high. The key preprint cites this problem and says the smoothness part is open.
+- **Confidence:** medium-high. The smoothness part has a proof, but only in an unrefereed text.
 - **Problem:** Give necessary and sufficient conditions for LG(V,J) to be a smooth algebraic variety; describe its Aut(V,J)-orbits.
 - **What is known:** [Kozlov, 2024, arXiv:2409.09855](https://arxiv.org/abs/2409.09855) (preprint, read theorem):
   - reduction to Jordan pencils with one eigenvalue (Thm 3.3);
@@ -32,8 +32,9 @@ Checked 24 Dec 2026. "Read theorem" = the statement was read in the paper; no pu
   - unique open orbit (Thm 6.2); dim = Σ j·n_j for half-sizes n_1 ≥ n_2 ≥ … (Thm 6.4); path connected (Thm 10.2);
   - l equal blocks: C([n/2]+l, l) orbits (Thm 9.2); two distinct blocks fully classified (Section 11);
   - for J_{0,2}⊕J_{0,6}⊕…⊕J_{0,4n−2} with n > 5 there are **infinitely many** orbits (Lemma 8.2).
-- **What remains:** The smoothness criterion (his Problem 14.8, citing 5.3). Remark 14.4 expects LG to be non-smooth unless all Jordan blocks are 2×2, when it is a product of Lagrangian Grassmannians. For one real 4×4 block it is a pinched torus, so singular. Also: for which pencils is the number of orbits finite?
-- **Next step for us:** Prove "smooth ⇔ all Jordan blocks are 2×2" by computing the Zariski tangent space at a point of a minimal orbit and comparing with Σ j·n_j. Decide first whether "smooth" refers to the reduced variety or the scheme. Tractability: med/high.
+- **Smoothness criterion:** the reduced variety LG(V,J) is smooth if and only if all Jordan blocks are 2×2; Kronecker blocks are arbitrary. Kozlov expects this in Remark 14.4 and asks for it in Problem 14.8. A proof is in [ipitchford/sharp-bilagrangian-smoothness](https://github.com/ipitchford/sharp-bilagrangian-smoothness) (12 September 2026): an unrefereed candidate made with an AI system, without a formal proof. We read it and found no error, but did not check it line by line.
+- **What remains:** The description of the orbits in general. In particular, for which pencils is the number of orbits finite?
+- **Next step for us:** None planned. The smoothness part needs a referee, not another proof; see our [note](../solutions/5.3-bilagrangian-grassmannian/).
 
 <a id="p5-4"></a>
 
