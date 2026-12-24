@@ -1,0 +1,15 @@
+number = "4.6"
+title = "Billiard locally conjugate to a rigid rotation (Treschev)"
+answer = "Yes, for every Diophantine angle"
+status = "verified"
+authors = ["Dmitrii Pukhov"]
+reviewers = []
+ai = "Claude (Anthropic): substantial use for the proof, the formalization and the text"
+reference = ""
+repository = "https://github.com/puhoshville/treschev-billiard"
+commit = "8e179e0788543e0d5824c57eb4836b787271e544"
+
+[lean]
+dir = "lean"
+module = "Treschev"
+theorems = ["Treschev.billiard", "Treschev.treschev", "Treschev.treschev_graph", "Treschev.N.treschev_conjecture"]
