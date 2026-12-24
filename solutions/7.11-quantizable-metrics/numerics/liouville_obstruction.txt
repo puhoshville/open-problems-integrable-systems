@@ -1,0 +1,4 @@
+n = 2  identity: True   d1 d2 W at a point: 0
+n = 3  identity: True   d1 d2 W at a point: 105212375415/5402342277152
+n = 4  identity: True   d1 d2 W at a point: -19768819753125/3188766102372536
+n = 6  identity: True   d1 d2 W at a point: -106083995945287500/1979592098752848061
