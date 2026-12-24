@@ -24,6 +24,9 @@ venv/
 .vscode/
 .claude/
 
+# State of unfinished work, see AGENTS.md
+WIP.md
+
 # Clones of external solutions made by tools/check.py
 .cache/
 

@@ -8,7 +8,8 @@ Solutions, partial results, counterexamples, corrections and reviews are all wel
 2. **Create the folder**: `python3 tools/new.py 4.13 pentagram-maps`.
 3. **Write the formal statement first**, in `lean/Solution/Statement.lean`. A draft pull request with only the statement is welcome: it is much cheaper to correct a statement than a finished proof.
 4. **Prove it**, with or without an agent.
-5. **Run** `python3 tools/check.py 4.13 --lean`, then `python3 tools/check.py --write`, and open a pull request.
+5. **Review it yourself**, for example with two agents on different models, and write the results in `REVIEW.md`: how many critical findings, suggestions and nits there were, and how many were fixed. [AGENTS.md](AGENTS.md) says how. No critical finding may be left open above `draft`.
+6. **Run** `python3 tools/check.py 4.13 --lean`, then `python3 tools/check.py --write`, and open a pull request.
 
 A solution developed in a repository of its own can stay there. Then the folder here has only `README.md` and `problem.toml` with the address and the commit, as in [4.6](solutions/4.6-treschev-billiard/).
 
@@ -20,7 +21,8 @@ A solution developed in a repository of its own can stay there. Then the folder 
 | `problem.toml` | Status, authors, use of AI, names of the Lean theorems |
 | `lean/Solution/Statement.lean` | The definitions and the statement. Imports only Mathlib, so it can be read alone |
 | `lean/Solution/Main.lean` | The proof, `Solution.main : Solution.statement`. Split it into more files as needed |
-| `paper/` | The proof written for people: LaTeX with PDF, or Markdown |
+| `REVIEW.md` | Results of your own review: findings by severity, fixed, rejected and open |
+| `paper/` | The proof written for people: LaTeX with PDF, or Markdown. An annotated HTML version with notes and figures is welcome |
 | `numerics/` | Optional experiments with their output. They are not part of the proof |
 
 ## Status

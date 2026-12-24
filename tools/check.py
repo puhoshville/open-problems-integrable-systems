@@ -47,11 +47,32 @@ def load(folder: Path) -> tuple[dict, list[str]]:
             if not any(f.suffix in {".md", ".tex", ".pdf"} for f in (folder / "paper").glob("*")):
                 err.append("paper/ has no proof written for people")
             err += statement_errors(folder / "lean/Solution/Statement.lean")
+            err += review_errors(folder / "REVIEW.md")
     if status in {"reviewed", "published"} and not set(p.get("reviewers", [])) - set(p.get("authors", [])):
         err.append("problem.toml: 'reviewers' must name someone who is not an author")
     if status == "published" and not p.get("reference"):
         err.append("problem.toml: a published solution needs 'reference'")
     return p, err
+
+
+def review_errors(f: Path) -> list[str]:
+    if not f.exists():
+        return ["REVIEW.md is missing, copy it from solutions/_template"]
+    text = f.read_text(encoding="utf-8")
+    if "TODO" in text:
+        return ["REVIEW.md still contains TODO"]
+    err = []
+    for name in ("Critical", "Suggestion", "Nit"):
+        row = re.search(rf"(?m)^\|\s*{name}\s*\|\s*(\d+)\s*\|\s*(\d+)\s*\|\s*(\d+)\s*\|\s*(\d+)\s*\|", text)
+        if not row:
+            err.append(f"REVIEW.md: the row {name} needs four numbers")
+            continue
+        found, fixed, rejected, still_open = map(int, row.groups())
+        if found != fixed + rejected + still_open:
+            err.append(f"REVIEW.md: in the row {name}, found is not fixed + rejected + open")
+        if name == "Critical" and still_open:
+            err.append("REVIEW.md: a critical finding is open, the status must be draft")
+    return err
 
 
 def statement_errors(f: Path) -> list[str]:
