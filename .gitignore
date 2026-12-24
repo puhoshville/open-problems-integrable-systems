@@ -1,3 +1,31 @@
-# The source paper is not redistributed here (arXiv non-exclusive licence): https://arxiv.org/abs/1804.03737
-open_problems.pdf
+# Lean build products and downloaded packages (several GB)
+.lake/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# LaTeX by-products (the PDF of the paper is kept)
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+
+# Editors, OS, local settings
 .DS_Store
+.idea/
+.vscode/
+.claude/
+
+# Clones of external solutions made by tools/check.py
+.cache/
+
+# The source paper is not redistributed here (arXiv non-exclusive licence): https://arxiv.org/abs/1804.03737
+/open_problems.pdf

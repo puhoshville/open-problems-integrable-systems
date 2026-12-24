@@ -1,0 +1,13 @@
+number = "{{number}}"
+title = "{{title}}"
+answer = "TODO: one line, e.g. No, counterexample in dimension 3"
+status = "draft"          # draft | verified | reviewed | published, see CONTRIBUTING.md
+authors = ["TODO"]
+reviewers = []            # people who are not authors and compared the Lean statement with the problem
+ai = "TODO: which AI systems were used and for what, or none"
+reference = ""            # journal reference, for published
+
+[lean]
+module = "Solution"
+statement = "Solution.statement"
+theorems = ["Solution.main"]   # the first one must prove the statement

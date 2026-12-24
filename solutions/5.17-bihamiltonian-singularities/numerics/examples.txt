@@ -1,0 +1,3 @@
+elliptic-elliptic | closed True True | Nijenhuis True | {s1,s2}=0: True | rank dPhi(0)= 0 | Hessians independent: True | eigenvalues of a combination {-2*I/5: 1, 2*I/5: 1, -3*I/10: 1, 3*I/10: 1}
+elliptic-hyperbolic | closed True True | Nijenhuis True | {s1,s2}=0: True | rank dPhi(0)= 0 | Hessians independent: True | eigenvalues of a combination {-2*I/5: 1, 2*I/5: 1, -3/10: 1, 3/10: 1}
+focus-focus | closed True True | Nijenhuis True | {s1,s2}=0: True | rank dPhi(0)= 0 | Hessians independent: True | eigenvalues of a combination {-2 - 7*I/5: 1, -2 + 7*I/5: 1, 2 - 7*I/5: 1, 2 + 7*I/5: 1}

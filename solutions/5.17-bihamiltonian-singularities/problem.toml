@@ -1,0 +1,13 @@
+number = "5.17"
+title = "Singularities of Φ for bi-Hamiltonian systems with recursion operator R"
+answer = "Partial: solved where the eigenvalues are distinct"
+status = "draft"          # draft | verified | reviewed | published, see CONTRIBUTING.md
+authors = ["Dmitrii Pukhov"]
+reviewers = []            # people who are not authors and compared the Lean statement with the problem
+ai = "Claude (Anthropic): found the argument and wrote the check"
+reference = ""            # journal reference, for published
+
+[lean]
+module = "Solution"
+statement = "Solution.statement"
+theorems = ["Solution.main"]   # the first one must prove the statement

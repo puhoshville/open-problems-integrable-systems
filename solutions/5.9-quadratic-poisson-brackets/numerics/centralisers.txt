@@ -1,0 +1,9 @@
+Jacobi 0
+x deg f 1 dim centraliser, deg<=4: 5
+x*y*z deg f 3 dim centraliser, deg<=4: 2
+x + y deg f 1 dim centraliser, deg<=4: 5
+x*y + z deg f 2 dim centraliser, deg<=4: 3
+x + y + z deg f 1 dim centraliser, deg<=4: 5
+x*y + x*z + y*z deg f 2 dim centraliser, deg<=4: 3
+x**2 + y*z deg f 2 dim centraliser, deg<=4: 3
+x*z + x + y**2 deg f 2 dim centraliser, deg<=4: 3
