@@ -1,0 +1,7 @@
+f=3+cos x1
+  integrals of degree 1 : dim, spectral gap = (2, 0.072919)
+  integrals of degree 2 : dim, spectral gap = (4, 0.021494)
+  integrals of degree 3 : dim, spectral gap = (6, 0.006477)
+  residual of quantising F_1, band 1 : 6.97e-02
+  residual of quantising F_1, band 2 : 3.79e-15
+  residual of quantising F_1, band 3 : 5.51e-15
