@@ -1,0 +1,5 @@
+s=0: dim 4, isotropic for A and B: True, rank of P^2 on L: 0
+s=1: dim 4, isotropic for A and B: True, rank of P^2 on L: 1
+s=1/1000: dim 4, isotropic for A and B: True, rank of P^2 on L: 1
+s=-7/3: dim 4, isotropic for A and B: True, rank of P^2 on L: 1
+ALL OK

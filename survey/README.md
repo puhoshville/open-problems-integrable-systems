@@ -45,9 +45,8 @@ This is our recommendation, ordered by expected result per effort.
 | 6 | 4.13 | Measure degree growth of T_{(1,2),(1,2)} and larger cases modulo primes | Cheap experiment that could refute the conjecture |
 | 7 | 5.8 | Check codim Sing ≥ 2 for the gl(3)* family | Finite computer algebra, settles a stated conjecture |
 | 8 | 5.13, 5.16 | Order 4 in y; dimension n = 4 | Known methods extend, and the authors still ask for it |
-| 9 | 5.3 | Prove "smooth ⇔ all Jordan blocks are 2×2" | Clear conjecture with a tangent-space approach |
-| 10 | 2.4 | Resonance s = 2, analytic case | Clean first case with a predicted answer |
-| 11 | 4.7 | Higher-order perturbation series by computer | Good numerical targets, theory harder |
+| 9 | 2.4 | Resonance s = 2, analytic case | Clean first case with a predicted answer |
+| 10 | 4.7 | Higher-order perturbation series by computer | Good numerical targets, theory harder |
 
 Not recommended as first targets: 3.9 (at least seven papers in 2026), 4.1 (auditing a 146-page proof), and 3.2, 5.5, 4.3 (no visible way in).
 
@@ -96,7 +95,7 @@ Not recommended as first targets: 3.9 (at least seven papers in 2026), 4.1 (audi
 | [4.13](section-4.md#p4-13) | Integrability of the pentagram maps T_{I,I} (Khesin, Soloviev)                              | 🔴 Open         | Not covered by the long-diagonal theorems                                  | [2203.07578](https://arxiv.org/abs/2203.07578)           | high (experiment)        |
 | [4.14](section-4.md#p4-14) | Noncommutative leapfrog and pentagram maps (Retakh)                                         | 🟡 Partial      | Lax forms and involution; completeness missing                             | [2405.06122](https://arxiv.org/abs/2405.06122)           | med–high                 |
 | [5.2](section-5.md#p5-2)   | Aut(V,J)-orbits on V and on k-dimensional subspaces                                         | 🟡 Partial      | Jordan pencils only                                                        | [2409.09855](https://arxiv.org/abs/2409.09855)           | high (vectors)           |
-| [5.3](section-5.md#p5-3)   | Smoothness and orbits of the bi-Lagrangian Grassmannian LG(V,J)                             | 🟡 Partial      | Orbits largely described; smoothness criterion open                        | [2409.09855](https://arxiv.org/abs/2409.09855)           | med–high                 |
+| [5.3](section-5.md#p5-3)   | Smoothness and orbits of the bi-Lagrangian Grassmannian LG(V,J)                             | 🟡 Partial      | Orbits largely described; smoothness criterion proved, unrefereed          | [2409.09855](https://arxiv.org/abs/2409.09855), [GitHub](https://github.com/ipitchford/sharp-bilagrangian-smoothness)| none planned             |
 | [5.4](section-5.md#p5-4)   | Bi-integrable systems of every algebraic type                                               | 🟡 Partial      | Nearly complete                                                            | [2410.21642](https://arxiv.org/abs/2410.21642)           | high                     |
 | [5.5](section-5.md#p5-5)   | Generalised Argument Shift conjecture                                                       | 🔴 Open         | Still a conjecture                                                         | [2307.10418](https://arxiv.org/abs/2307.10418)           | low                      |
 | [5.6](section-5.md#p5-6)   | Jordan–Kronecker invariants of classes of Lie algebras                                      | 🔵 Programmatic | Several classes done; parabolics, centralisers untouched                   | [2409.09535](https://arxiv.org/abs/2409.09535)           | high (computation)       |

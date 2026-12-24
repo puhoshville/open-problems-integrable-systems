@@ -1,0 +1,27 @@
+p=2 sizes=2,1,1 type (2, 1, 1): 260 lines ok, obstructed sums 0/1200, every L has one: [False]  ok
+p=2 sizes=2,1,1 type (1, 1, 1, 1): 260 lines ok, obstructed sums 185/1200, every L has one: [True]  ok
+ALL OK
+p=2 sizes=2,2 type (2, 2): 260 lines ok, obstructed sums 0/1200, every L has one: [False]  ok
+p=2 sizes=2,2 type (2, 1, 1): 260 lines ok, obstructed sums 46/1200, every L has one: [True]  ok
+p=2 sizes=2,2 type (1, 1, 1, 1): 65 lines ok, obstructed sums 50/300, every L has one: [True]  ok
+ALL OK
+p=2 sizes=3,1 type (3, 1): 260 lines ok, obstructed sums 0/1200, every L has one: [False]  ok
+p=2 sizes=3,1 type (2, 2): 260 lines ok, obstructed sums 157/1200, every L has one: [True]  ok
+p=2 sizes=3,1 type (2, 1, 1): 260 lines ok, obstructed sums 138/1200, every L has one: [True]  ok
+ALL OK
+p=3 sizes=2,1 type (2, 1): 520 lines ok, obstructed sums 0/1200, every L has one: [False]  ok
+p=3 sizes=2,1 type (1, 1, 1): 520 lines ok, obstructed sums 258/1200, every L has one: [True]  ok
+ALL OK
+p=3 sizes=2 type (2,): 520 lines ok, obstructed sums 0/1200, every L has one: [False]  ok
+p=3 sizes=2 type (1, 1): 130 lines ok, obstructed sums 52/300, every L has one: [True]  ok
+ALL OK
+p=3 sizes=3 type (3,): 520 lines ok, obstructed sums 0/1200, every L has one: [False]  ok
+p=3 sizes=3 type (2, 1): 520 lines ok, obstructed sums 156/1200, every L has one: [True]  ok
+ALL OK
+p=3 sizes=4 type (4,): 520 lines ok, obstructed sums 0/1200, every L has one: [False]  ok
+p=3 sizes=4 type (3, 1): 520 lines ok, obstructed sums 59/1200, every L has one: [True]  ok
+p=3 sizes=4 type (2, 2): 130 lines ok, obstructed sums 137/300, every L has one: [True]  ok
+ALL OK
+p=5 sizes=2 type (2,): 1040 lines ok, obstructed sums 0/1200, every L has one: [False]  ok
+p=5 sizes=2 type (1, 1): 260 lines ok, obstructed sums 86/300, every L has one: [True]  ok
+ALL OK

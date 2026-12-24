@@ -1,0 +1,13 @@
+number = "5.3"
+title = "Smoothness and orbits of the bi-Lagrangian Grassmannian LG(V,J)"
+answer = "Smooth iff all Jordan blocks are 2x2: already solved in github.com/ipitchford/sharp-bilagrangian-smoothness (unrefereed); orbits open"
+status = "draft"          # draft | verified | reviewed | published, see CONTRIBUTING.md
+authors = ["see ipitchford/sharp-bilagrangian-smoothness"]
+reviewers = []            # people who are not authors and compared the Lean statement with the problem
+ai = "The cited proof: OpenAI Codex, by its own description. The notes here: Claude Opus"
+reference = ""            # journal reference, for published
+
+[lean]
+module = "Solution"
+statement = "Solution.statement"
+theorems = []   # nothing is proved in Lean

@@ -1,0 +1,41 @@
+p=2 sizes=[1, 1, 1] dim=6 points=135 points/p^dim=2.109
+  type (1, 1, 1): 135 points, tangent dim [6], sum j*m_j = 6, has complement [True]  ok
+ALL OK
+p=2 sizes=[2, 1] dim=4 points=39 points/p^dim=2.438
+  type (2, 1): 36 points, tangent dim [4], sum j*m_j = 4, has complement [True]  ok
+  type (1, 1, 1): 3 points, tangent dim [6], sum j*m_j = 6, has complement [False]  ok
+ALL OK
+p=2 sizes=[2, 2] dim=6 points=151 points/p^dim=2.359
+  type (2, 2): 120 points, tangent dim [6], sum j*m_j = 6, has complement [True]  ok
+  type (2, 1, 1): 30 points, tangent dim [7], sum j*m_j = 7, has complement [False]  ok
+  type (1, 1, 1, 1): 1 points, tangent dim [10], sum j*m_j = 10, has complement [False]  ok
+ALL OK
+p=2 sizes=[3, 1] dim=5 points=87 points/p^dim=2.719
+  type (3, 1): 72 points, tangent dim [5], sum j*m_j = 5, has complement [True]  ok
+  type (2, 2): 6 points, tangent dim [6], sum j*m_j = 6, has complement [False]  ok
+  type (2, 1, 1): 9 points, tangent dim [7], sum j*m_j = 7, has complement [False]  ok
+ALL OK
+p=3 sizes=[1, 1] dim=3 points=40 points/p^dim=1.481
+  type (1, 1): 40 points, tangent dim [3], sum j*m_j = 3, has complement [True]  ok
+ALL OK
+p=3 sizes=[2, 1] dim=4 points=148 points/p^dim=1.827
+  type (2, 1): 144 points, tangent dim [4], sum j*m_j = 4, has complement [True]  ok
+  type (1, 1, 1): 4 points, tangent dim [6], sum j*m_j = 6, has complement [False]  ok
+ALL OK
+p=3 sizes=[2] dim=2 points=13 points/p^dim=1.444
+  type (2,): 12 points, tangent dim [2], sum j*m_j = 2, has complement [True]  ok
+  type (1, 1): 1 points, tangent dim [3], sum j*m_j = 3, has complement [False]  ok
+ALL OK
+p=3 sizes=[3] dim=3 points=40 points/p^dim=1.481
+  type (3,): 36 points, tangent dim [3], sum j*m_j = 3, has complement [True]  ok
+  type (2, 1): 4 points, tangent dim [4], sum j*m_j = 4, has complement [False]  ok
+ALL OK
+p=3 sizes=[4] dim=4 points=121 points/p^dim=1.494
+  type (4,): 108 points, tangent dim [4], sum j*m_j = 4, has complement [True]  ok
+  type (3, 1): 12 points, tangent dim [5], sum j*m_j = 5, has complement [False]  ok
+  type (2, 2): 1 points, tangent dim [6], sum j*m_j = 6, has complement [False]  ok
+ALL OK
+p=5 sizes=[2] dim=2 points=31 points/p^dim=1.240
+  type (2,): 30 points, tangent dim [2], sum j*m_j = 2, has complement [True]  ok
+  type (1, 1): 1 points, tangent dim [3], sum j*m_j = 3, has complement [False]  ok
+ALL OK
